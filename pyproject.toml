@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mambatf"
+version = "0.1.0"
+description = "MambaTF: BiMamba-based TF binding signal prediction from DNA and ATAC-seq inputs."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "biopython",
+  "einops",
+  "h5py",
+  "numpy",
+  "pandas",
+  "pyBigWig",
+  "pysam",
+  "tensorboard",
+  "torch",
+  "torchmetrics",
+  "tqdm",
+  "transformers",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

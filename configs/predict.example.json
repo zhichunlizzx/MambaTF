@@ -1,0 +1,18 @@
+{
+  "checkpoint_path": "/path/to/model.best.pth",
+  "output_dir": "outputs/predict_run",
+  "reference_genome_file": "/path/to/hg19.fa",
+  "reference_genome_fai": "/path/to/hg19.fa.fai",
+  "samples": "/path/to/test.bed",
+  "sequence_data_file": [],
+  "device": "cuda:0",
+  "window_width": 16,
+  "batch_size": 1,
+  "model": {
+    "channels": 384,
+    "num_heads": 8,
+    "num_transformer_layers": 3,
+    "pooling_type": "max",
+    "target_length": 7168
+  }
+}
